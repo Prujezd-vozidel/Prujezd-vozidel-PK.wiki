@@ -1,0 +1,13 @@
+h1. I iterace
+
+h2. Plán iterace
+
+* Plánování průběhu projektu
+* Vytvoření specifikace požadavků
+* Vytvoření wiki stránek
+* Založení projektu na github a spárování s redmine 
+
+h2. Retrospektiva
+
+Všechny naplánované úkoly byly splněny. Wiki stránky je potřeba dodělat a sepsat vizi projektu.
+Iterace se o týden protáhla z důvodu komunikace o upřesnění významu dat poskytnutých krajem.
