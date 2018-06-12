@@ -1,0 +1,12 @@
+h1. VI iterace
+
+h2. Plan iterace
+
+* Grafy (vyber typu grafu u poctu vozidel, pridat prumery za cele vybrane obdobi / za dny)
+* Export dat (csv, pdf)
+* Dolazeni vsech casti aplikace do podoby vhodne k predani zakaznikovi
+* Verifikace vsech casti aplikace
+* Technicka dokumentace
+* Prezentace na ASWI
+* Predani projektu
+* Uzavreni projektu
