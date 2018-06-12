@@ -1,0 +1,8 @@
+h1. Plán iterací
+
+# [[I. iterace]]
+# [[II. iterace]]
+# [[III. iterace]]
+# [[IV. iterace]]
+# [[V. iterace]]
+# [[VI. iterace]]
