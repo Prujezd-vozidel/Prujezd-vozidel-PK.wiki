@@ -1,0 +1,13 @@
+h1. Dokumenty
+
+h3. Specifikace požadavků
+
+https://docs.google.com/document/d/1yRWKA1heH80R4c5HKvUdNGpVz81zdU2iYTn7iudHKmQ/edit
+
+h3. Technická dokumentace
+
+https://docs.google.com/document/d/19wHHi7aePEN41UPdVsQuE0T1saP7fzHI5oKGEdgtD_Q/edit
+
+h3. Prezentace ASWI
+
+https://docs.google.com/presentation/d/1tfkbvPotGaKF-yKizKvHhJqhTWPuneQwdFkZFmd197E/edit#slide=id.g37f5963eac_0_77
