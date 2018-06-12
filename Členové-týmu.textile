@@ -1,0 +1,15 @@
+h1. Členové týmu
+
+h2. Vedoucí práce
+
+Ing. Martin Dostal, Ph.D. (madostal@kiv.zcu.cz)
+
+h2. Vedoucí týmu
+
+Bc. David Pivovar (pivovar@students.zcu.cz) - student navazujícího studijního programu MEDICÍNSKÁ INFORMATIKA.
+
+h2. Vývojáři
+
+Bc. Jan Kohlíček (kohl@students.zcu.cz) - student navazujícího studijního programu SOFTWAROVÉ INŽENÝRSTVÍ.
+Bc. Michal Horký (horkmi@students.zcu.cz) - student navazujícího studijního programu MEDICÍNSKÁ INFORMATIKA.
+Bc. Zdeněk Valeš (valesz@students.zcu.cz) - student navazujícího studijního programu SOFTWAROVÉ INŽENÝRSTVÍ.
