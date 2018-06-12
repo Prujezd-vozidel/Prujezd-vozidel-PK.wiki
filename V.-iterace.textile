@@ -1,0 +1,19 @@
+h1. V iterace
+
+h2. Plan iterace
+
+* Zobrazovani grafu
+* Technicka dokumentace
+* Cron - nacteni geo souradnic zarizeni z google locations a ulozeni do databaze
+* Rozsireni pro prumer dat za den (VI. iterace)
+* Zprovozneni na skolnim serveru
+
+h2. Retrospektiva
+
+Graf rychlosti za casove obdobi ok. Graf poctu vozidel by bylo vhodne zmenit na spojnicove (kdyz se budou prekryvat budou tam lepe videt rozdily, nez kdyz se data naskladaji na sebe). Bylo by dobre pridat grafy prumeru za cele vybrane obdobi / za dny. Urcite pridat tabulku s cisly (+ moznost vyexportovat do csv, pdf, ...)
+
+Technicka dokumentace stale neni dokoncena.
+
+2 issues nebylo omylem prirazeno k iteraci.
+
+Migrace
