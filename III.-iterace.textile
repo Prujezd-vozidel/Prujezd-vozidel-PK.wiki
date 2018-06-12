@@ -1,0 +1,16 @@
+h1. III iterace
+
+h2. Plán iterace
+
+* Rest API (+ komunikace s databazi)
+* UI aplikace (+ komunikace s Rest API)
+* Demo aplikace - backend propojen s UI a databází
+* Zprovoznění backendu na školním prostředí
+
+h2. Retrospektiva
+
+Vytvoreny vsechny funkcni celky aplikace. Rest API komunikuje s databazi. Propojeni UI aplikace s Rest API nekompletni, zbyva vyresit autentizaci (v pristi iteraci).
+Demo aplikace neni zprovozneno na skolnim prostredi kvuli technickym problemum. Presunuto na dalsi iteraci. Je potreba asistence M.Dostala.
+Rozsireni vize a specifikace, pridani use- case diagramu a zakladni architektury. Podrobna architektura bude sepsana ve 4. iteraci.
+
+V pristich iteracich je treba rozsirit strukturu dat o souhrny prumer za jeden den pro zobrazovani velkeho casoveho okna (1 rok).
